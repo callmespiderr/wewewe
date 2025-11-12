@@ -1,0 +1,78 @@
+.about {
+    padding: 30px 0 0 0;
+}
+
+/* .subtittle {
+    font-size: 18px;
+    font-family: 'MTSansRegular';
+    color: rgb(255, 255, 255);
+    margin: 0;
+} */
+
+.about_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about_tittle {
+    color: orange;
+    font-size: 52px;
+    margin: 0;
+    max-width: 500px;
+    position: relative;
+}
+
+.about_tittle::before {
+    content: "что Вас ждет?";
+    position: absolute;
+    top: -25px;
+    font-size: 20px;
+    font-family: 'MTSansRegular';
+    color: rgb(255, 255, 255);
+    margin: 0;
+    font-weight: 100;
+}
+
+.about_desc {
+    font-size: 20px;
+    color: white;
+    font-family: 'MTSansRegular';
+    margin: 0;
+    max-width: 700px;
+}
+
+.about_card {
+    margin: 30px 0 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 50px;
+}
+
+.about_card .card:nth-child(2) {
+    margin: 130px 0 0 0;
+}
+
+@media (max-width: 1160px) {
+    .about_content {
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+        gap: 20px;
+    }
+
+    .about_card {
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+    }
+
+    .about_desc {
+        max-width: 500px;
+    }
+
+    .about_card .card:nth-child(2) {
+        margin: 0;
+    }
+}

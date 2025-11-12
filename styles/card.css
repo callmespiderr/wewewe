@@ -1,0 +1,47 @@
+.card {
+    max-width: 370px;
+    height: 800px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+}
+.card_tittle {
+    font-size: 50px;
+    color: orange;
+    align-self: center;
+    padding: 0 0 52px 0;
+}
+
+.card_tittle::before {
+    content: "01";
+    position: absolute;
+    font-size: 150px;
+    font-family: 'MTSansRegular';
+    font-weight: 400;
+    opacity: 10%;
+    color: white;
+}
+
+.card_desc {
+    font-size: 20px;
+    padding: 0 0 10px 0;
+    font-family: 'MTSansRegular';
+    color: white;
+    text-align: justify;
+}
+.card_img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    /* aspect-ratio: auto; */
+}
+
+.card_tt-sc::before {
+    content: "02";
+}
+
+.card_tt-th::before {
+    content: "03";
+}

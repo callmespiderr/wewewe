@@ -1,0 +1,69 @@
+.pricing_wrapper {
+    width: 100%;
+    display: flex;
+    /* justify-content: start;
+    align-items: start; */
+    padding: 90px 0 50px 0;
+    flex-wrap: wrap;
+}
+
+.pricing_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    row-gap: 20px;
+}
+
+.pricing_ttl {
+    color: orange;
+    font-size: 40px;
+}
+
+.locals-logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.img:hover {
+    cursor: pointer;
+}
+
+.pricing_desc {
+    color: white;
+    font-family: 'MTSansRegular';
+    font-size: 22px;
+}
+
+.communication-ttl {}
+
+.end {
+    color: orange;
+}
+
+@media (max-width: 456px) {
+    .pricing_wrapper {
+        justify-content: center;
+    }
+
+    .pricing_content {
+        text-align: center;
+    }
+}
+
+/* .pricing_form {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+}
+
+.input_form {
+    width: 100%;
+}
+
+.input {
+}
+
+.btn_main {
+} */

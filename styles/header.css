@@ -1,0 +1,82 @@
+.logo {
+    width: 100px;
+}
+
+.gps {
+    height: 13px;
+}
+
+.header_wrapper {
+    width: 100%;
+    height: 80px;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_nav-list {
+    display: flex;
+    column-gap: 60px;
+    column-gap: min(60px, 4vw);
+}
+
+.header_nav-link {
+    font-size: 25px;
+
+}
+
+.header_nav-link:hover {
+    color:orange;
+}
+
+.header_actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gps {
+    height: 13px;
+}
+
+.btn {
+    width: 160px;
+    height: 2rem;
+    text-align: center;
+    font-family: 'MTSans';
+    font-size: 16px;
+    border: 1px solid var(--bgc-gray);
+    border-radius: 20px;
+}
+
+.btn:hover {
+    background-color: rgb(158, 158, 158);
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .btn {
+        width: 2.2rem;
+        height: 2.2rem;
+        border: 1px solid var(--bgc-gray);
+        border-radius: 50%;
+        display: flex;
+        justify-content: end;
+        align-items: end;
+    }
+
+    .gps {
+        visibility: hidden;
+    }
+
+    .btn-tittle {
+        visibility: hidden;
+    }
+
+    .header_nav-item {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {}
